@@ -1,5 +1,5 @@
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
-import { Github } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import RevealTitle from "@/components/RevealTitle";
 import StickerButtons from "@/components/StickerButtons";
 import Marquee from "@/components/Marquee";
@@ -38,7 +38,7 @@ export default function Home() {
       />
       <section className="relative flex flex-1 flex-col items-center justify-center gap-6 px-6 pb-14 pt-28 text-center sm:gap-7">
         <motion.p {...fade(0.1)} className="chip">
-          portfólio — vol. 01
+          portfólio — vol. 02
         </motion.p>
         <motion.div
           style={{ x: ax, y: ay }}
@@ -63,17 +63,28 @@ export default function Home() {
         <motion.div {...fade(0.55)} className="mt-1 flex w-full justify-center">
           <StickerButtons />
         </motion.div>
-        <motion.a
-          {...fade(0.7)}
-          data-testid="home-github"
-          href={PROFILE.github}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-1 inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
-        >
-          <Github className="size-5" />
-          github
-        </motion.a>
+        <motion.div {...fade(0.7)} className="mt-1 flex items-center gap-7">
+          <a
+            data-testid="home-github"
+            href={PROFILE.github}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
+          >
+            <Github className="size-5" />
+            github
+          </a>
+          <a
+            data-testid="home-linkedin"
+            href={PROFILE.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
+          >
+            <Linkedin className="size-5" />
+            linkedin
+          </a>
+        </motion.div>
       </section>
       <Marquee />
     </main>

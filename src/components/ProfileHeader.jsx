@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Github } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { PROFILE } from "@/constants";
 
 export default function ProfileHeader() {
@@ -16,17 +16,30 @@ export default function ProfileHeader() {
           {PROFILE.role}
         </p>
       </div>
-      <a
-        href={PROFILE.github}
-        target="_blank"
-        rel="noreferrer"
-        data-testid="profile-github"
-        aria-label="GitHub de Ednardo"
-        className="mt-1 inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
-      >
-        <Github className="size-4" />
-        github
-      </a>
+      <div className="mt-1 flex items-center gap-6">
+        <a
+          href={PROFILE.github}
+          target="_blank"
+          rel="noreferrer"
+          data-testid="profile-github"
+          aria-label="GitHub de Ednardo"
+          className="inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
+        >
+          <Github className="size-4" />
+          github
+        </a>
+        <a
+          href={PROFILE.linkedin}
+          target="_blank"
+          rel="noreferrer"
+          data-testid="profile-linkedin"
+          aria-label="LinkedIn de Ednardo"
+          className="inline-flex items-center gap-2 font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
+        >
+          <Linkedin className="size-4" />
+          linkedin
+        </a>
+      </div>
     </div>
   );
 }
@@ -38,6 +51,7 @@ export function PageFooter() {
         <p className="font-mono-2 text-[10px] uppercase tracking-[0.16em] text-[var(--cor-texto-dim)]">
           © {new Date().getFullYear()} ednardo sousa — programa trilhas
         </p>
+        <div className="flex items-center gap-4">
         <a
           href={PROFILE.github}
           target="_blank"
@@ -48,6 +62,17 @@ export function PageFooter() {
         >
           <Github className="size-4" />
         </a>
+        <a
+          href={PROFILE.linkedin}
+          target="_blank"
+          rel="noreferrer"
+          data-testid="footer-linkedin"
+          aria-label="LinkedIn de Ednardo"
+          className="text-[var(--cor-texto-dim)] transition-colors hover:text-[var(--cor-acento)]"
+        >
+          <Linkedin className="size-4" />
+        </a>
+        </div>
       </div>
     </footer>
   );

@@ -1,4 +1,4 @@
-const ITEMS = ["front-end", "react", "javascript", "html", "css", "lógica de programação"];
+const ITEMS = ["front-end", "react", "javascript", "html", "css", "git & github", "responsividade", "lógica de programação"];
 
 export default function Marquee() {
   return (

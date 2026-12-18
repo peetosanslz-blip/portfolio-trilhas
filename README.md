@@ -7,8 +7,8 @@ Portfólio pessoal desenvolvido para o desafio de front-end do **Programa Trilha
 ## Páginas
 
 - **Página inicial** — foto, nome, descrição ("Desenvolvedor Front-end no Programa Trilhas"), botões **Sobre mim**, **Veja meus projetos** e **Acesse os meus certificados**
-- **Sobre mim** — perfil no topo e, abaixo, um texto sobre minha trajetória, interesses em tecnologia e objetivos profissionais
-- **Veja meus projetos** — perfil no topo e cards de projetos, cada um com foto e botão "Acessar projeto →" que leva ao repositório ou site do projeto
+- **Sobre mim** — perfil no topo, texto sobre minha trajetória, o que aprendi no Programa Trilhas e minhas habilidades
+- **Veja meus projetos** — cards de projetos (Desafio 2 — Formulário Responsivo, Desafio 1 — este portfólio e projetos pessoais), cada um com foto, tecnologias e botão "Acessar projeto →"
 
 ## Tecnologias
 
@@ -48,3 +48,4 @@ src/
 
 **Ednardo Sousa Cantanhede Filho**
 - GitHub: [@peetosanslz-blip](https://github.com/peetosanslz-blip)
+- LinkedIn: [Ednardo Filho](https://www.linkedin.com/in/ednardo-filho-721a43413)

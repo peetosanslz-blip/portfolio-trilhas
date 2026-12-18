@@ -1,8 +1,15 @@
 import { motion } from "framer-motion";
 import ProfileHeader, { PageFooter } from "@/components/ProfileHeader";
-import { ABOUT_TEXT } from "@/constants";
+import { ABOUT_TEXT, ABOUT_TRILHAS, SKILLS } from "@/constants";
 
 const TAGS = ["programa trilhas", "front-end", "lógica de programação"];
+
+const reveal = (d) => ({
+  initial: { opacity: 0, y: 24 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, amount: 0.15 },
+  transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: d },
+});
 
 export default function Sobre() {
   return (
@@ -40,6 +47,13 @@ export default function Sobre() {
           >
             {ABOUT_TEXT}
           </motion.p>
+          <motion.p
+            {...reveal(0.16)}
+            data-testid="sobre-trilhas"
+            className="text-base leading-relaxed text-[var(--cor-texto-dim)] sm:text-lg"
+          >
+            {ABOUT_TRILHAS}
+          </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -57,6 +71,33 @@ export default function Sobre() {
               </span>
             ))}
           </motion.div>
+        </div>
+        <div className="wavy-divider w-full max-w-3xl" />
+        <div className="w-full max-w-3xl" data-testid="skills-section">
+          <motion.span {...reveal(0)} className="chip">
+            habilidades
+          </motion.span>
+          <div className="mt-8 grid gap-4 text-left sm:grid-cols-2">
+            {SKILLS.map((s, i) => (
+              <motion.div
+                key={s.group}
+                {...reveal(0.06 * i)}
+                data-testid={`skill-group-${i}`}
+                className="border border-[var(--cor-linha)] bg-[var(--cor-superficie)] p-5 shadow-[var(--shadow-card)] transition-colors duration-500 hover:border-[rgba(242,179,44,.55)]"
+              >
+                <p className="font-mono-2 text-[11px] uppercase tracking-[0.16em] text-[var(--cor-acento)]">
+                  {s.group}
+                </p>
+                <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                  {s.items.map((it) => (
+                    <li key={it} className="text-sm text-[var(--cor-texto)]">
+                      {it}
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
+            ))}
+          </div>
         </div>
       </section>
       <div className="mt-auto">
